@@ -6,13 +6,16 @@
     "start": "node dist/main.js",
     "start:dev": "nest start --watch",
     "build": "nest build",
-    "check": "tsc --noEmit"
+    "check": "tsc --noEmit",
+    "rag:index": "node dist/index-portfolio.js",
+    "rag:eval": "npm run build && node --test test/portfolio-rag.test.cjs"
   },
   "dependencies": {
     "@nestjs/common": "^11.1.6",
     "@nestjs/core": "^11.1.6",
     "@nestjs/platform-express": "^11.1.6",
     "@nestjs/serve-static": "^5.0.3",
+    "pg": "^8.23.1",
     "reflect-metadata": "^0.2.2",
     "rxjs": "^7.8.2"
   },
@@ -20,6 +23,7 @@
     "@nestjs/cli": "^11.0.10",
     "@types/express": "^5.0.3",
     "@types/node": "^24.19.1",
+    "@types/pg": "^8.23.1",
     "typescript": "^5.9.2"
   }
 }

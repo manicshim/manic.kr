@@ -23,6 +23,7 @@
     <nav>
       <a href="#work">Work</a>
       <a href="#about">About</a>
+      <a class="nav-qa" href="#portfolio-qa">경력 Q&amp;A</a>
       <a class="nav-cta" href="mailto:manic2soul@gmail.com">Contact <span aria-hidden="true">↗</span></a>
     </nav>
   </header>
@@ -44,7 +45,7 @@
         <p>정보는 많아도 보는 사람은 편해야 합니다.<br />지도와 달력이라는 익숙한 인터페이스로 풀었습니다.</p>
       </div>
 
-      <article class="project project-trip reveal">
+      <article class="project project-trip reveal" id="travel-atlas">
         <a class="project-visual" href="https://trip.manic.kr" target="_blank" rel="noopener noreferrer" aria-label="Travel Atlas 프로젝트 열기">
           <div class="map-grid"></div>
           <div class="map-road road-a"></div><div class="map-road road-b"></div><div class="map-road road-c"></div>
@@ -65,7 +66,7 @@
         </div>
       </article>
 
-      <article class="project project-duty reveal">
+      <article class="project project-duty reveal" id="duty-project">
         <a class="project-visual" href="https://duty.manic.kr" target="_blank" rel="noopener noreferrer" aria-label="Duty 프로젝트 열기">
           <div class="phone">
             <div class="phone-top"><span>9:41</span><span>● ◔</span></div>
@@ -109,6 +110,22 @@
         <div class="swatch swatch-paper"><span>Paper</span><code>#F4F5F0</code></div>
         <div class="swatch swatch-signal"><span>Signal</span><code>#C7FF42</code></div>
         <div class="swatch swatch-muted"><span>Muted</span><code>#7D827E</code></div>
+      </div>
+    </section>
+    <section class="portfolio-qa" id="portfolio-qa" aria-labelledby="portfolio-qa-title">
+      <h2 id="portfolio-qa-title">경력과 프로젝트 Q&amp;A</h2>
+      <form id="portfolio-question">
+        <label for="portfolio-question-input">공개 포트폴리오에 대해 질문해 보세요.</label>
+        <div class="portfolio-qa-input">
+          <input id="portfolio-question-input" type="text" maxlength="300"
+            placeholder="Travel Atlas에 사용한 기술은 무엇인가요?" required />
+          <button type="submit" disabled>질문하기</button>
+        </div>
+        <p class="portfolio-qa-note">검색과 답변 생성에 OpenAI를 사용할 수 있습니다. 개인 정보는 입력하지 마세요.</p>
+      </form>
+      <div class="portfolio-qa-result" aria-live="polite">
+        <p id="portfolio-answer"></p>
+        <ul id="portfolio-sources" aria-label="관련 공개 자료" hidden></ul>
       </div>
     </section>
   </main>
